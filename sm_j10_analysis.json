@@ -1,0 +1,68 @@
+[
+  {
+    "filename": "PSP101.SCH",
+    "n": 10,
+    "K": 5,
+    "critical_path": 0,
+    "total_duration_sum": 22,
+    "max_duration": 11,
+    "min_duration": 0,
+    "avg_duration": 3.6667,
+    "resource_capacities": [
+      6,
+      6,
+      5,
+      5,
+      6
+    ],
+    "avg_resource_req": [
+      1.8333,
+      2.3333,
+      2.8333,
+      2.1667,
+      3.5
+    ],
+    "resource_utilisation": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "parallelism_index": 0,
+    "avg_successors": 2.3333
+  },
+  {
+    "filename": "PSP102.SCH",
+    "n": 10,
+    "K": 5,
+    "critical_path": 0,
+    "total_duration_sum": 31,
+    "max_duration": 11,
+    "min_duration": 1,
+    "avg_duration": 5.1667,
+    "resource_capacities": [
+      4,
+      6,
+      4,
+      4,
+      6
+    ],
+    "avg_resource_req": [
+      2.6667,
+      3.0,
+      1.5,
+      1.1667,
+      2.5
+    ],
+    "resource_utilisation": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "parallelism_index": 0,
+    "avg_successors": 1.4167
+  }
+]
